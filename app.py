@@ -11,9 +11,9 @@ from sentence_transformers import SentenceTransformer
 st.set_page_config(page_title="RBI MPC Policy RAG & Tone Tracker", layout="wide")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(BASE_DIR, "data")
-VECTORSTORE_DIR = os.path.join(BASE_DIR, "vectorstore")
-EVAL_PATH = os.path.join(BASE_DIR, "eval", "eval_results.json")
+DATA_DIR = BASE_DIR
+VECTORSTORE_DIR = BASE_DIR
+EVAL_PATH = os.path.join(BASE_DIR, "eval_results.json")
 
 st.title("RBI Monetary Policy RAG & Hawkish/Dovish Tracker")
 st.caption("Open-source hybrid retrieval (BM25 + bge-base-en-v1.5 + RRF) over official RBI MPC Minutes")
