@@ -1,0 +1,58 @@
+{
+  "num_questions": 5,
+  "hit_rate_at_3": 0.8,
+  "hit_rate_at_5": 0.8,
+  "mrr": 0.667,
+  "details": [
+    {
+      "question": "Why did the MPC shift its stance to calibrated tightening in October 2026?",
+      "expected_speaker": "Dr. Poonam Gupta",
+      "found_at_rank": null,
+      "top_3_speakers": [
+        "MPC Resolution & Overview",
+        "MPC Resolution & Overview",
+        "Prof. Ram Singh"
+      ]
+    },
+    {
+      "question": "What was the MPC's unanimous decision on the policy repo rate in October 2026?",
+      "expected_speaker": "MPC Resolution & Overview",
+      "found_at_rank": 1,
+      "top_3_speakers": [
+        "MPC Resolution & Overview",
+        "MPC Resolution & Overview",
+        "MPC Resolution & Overview"
+      ]
+    },
+    {
+      "question": "What did Shri Saugata Bhattacharya say about tightening monetary policy to bring inflation closer to target?",
+      "expected_speaker": "Shri Saugata Bhattacharya",
+      "found_at_rank": 1,
+      "top_3_speakers": [
+        "Shri Saugata Bhattacharya",
+        "Shri Indranil Bhattacharyya",
+        "Shri Saugata Bhattacharya"
+      ]
+    },
+    {
+      "question": "What was Dr. Nagesh Kumar's view in the August 2026 MPC minutes?",
+      "expected_speaker": "Dr. Nagesh Kumar",
+      "found_at_rank": 3,
+      "top_3_speakers": [
+        "MPC Resolution & Overview",
+        "MPC Resolution & Overview",
+        "Dr. Nagesh Kumar"
+      ]
+    },
+    {
+      "question": "What was Prof. Ram Singh's view on growth and inflation in August 2026?",
+      "expected_speaker": "Prof. Ram Singh",
+      "found_at_rank": 1,
+      "top_3_speakers": [
+        "Prof. Ram Singh",
+        "MPC Resolution & Overview",
+        "MPC Resolution & Overview"
+      ]
+    }
+  ]
+}
