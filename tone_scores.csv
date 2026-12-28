@@ -1,0 +1,33 @@
+meeting_date,repo_rate,stance,speaker,para_range,tone_label,tone_score
+2026-08-05,5.25,neutral,MPC Resolution & Overview,Para 2-5,Hawkish,1
+2026-08-05,5.25,neutral,MPC Resolution & Overview,Para 6-9,Neutral,0
+2026-08-05,5.25,neutral,MPC Resolution & Overview,Para 10-13,Neutral,0
+2026-08-05,5.25,neutral,MPC Resolution & Overview,Para 14-19,Hawkish,1
+2026-08-05,5.25,neutral,Dr. Nagesh Kumar,Para 20-24,Neutral,0
+2026-08-05,5.25,neutral,Dr. Nagesh Kumar,Para 25,Neutral,0
+2026-08-05,5.25,neutral,Shri Saugata Bhattacharya,Para 26-29,Neutral,0
+2026-08-05,5.25,neutral,Shri Saugata Bhattacharya,Para 30-31,Neutral,0
+2026-08-05,5.25,neutral,Prof. Ram Singh,Para 32-36,Dovish,-1
+2026-08-05,5.25,neutral,Prof. Ram Singh,Para 37-40,Neutral,0
+2026-08-05,5.25,neutral,Prof. Ram Singh,Para 41,Neutral,0
+2026-08-05,5.25,neutral,Shri Indranil Bhattacharyya,Para 42-44,Hawkish,1
+2026-08-05,5.25,neutral,Shri Indranil Bhattacharyya,Para 45-46,Hawkish,1
+2026-08-05,5.25,neutral,Dr. Poonam Gupta,Para 47-51,Neutral,0
+2026-08-05,5.25,neutral,Dr. Poonam Gupta,Para 52,Neutral,0
+2026-08-05,5.25,neutral,Shri Sanjay Malhotra,Para 53-56,Neutral,0
+2026-08-05,5.25,neutral,Shri Sanjay Malhotra,Para 57,Neutral,0
+2026-10-07,5.5,calibrated tightening,MPC Resolution & Overview,Para 2-5,Hawkish,1
+2026-10-07,5.5,calibrated tightening,MPC Resolution & Overview,Para 6-10,Hawkish,1
+2026-10-07,5.5,calibrated tightening,MPC Resolution & Overview,Para 11-15,Neutral,0
+2026-10-07,5.5,calibrated tightening,MPC Resolution & Overview,Para 16-22,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Dr. Nagesh Kumar,Para 23-25,Neutral,0
+2026-10-07,5.5,calibrated tightening,Dr. Nagesh Kumar,Para 26,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Shri Saugata Bhattacharya,Para 27-32,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Shri Saugata Bhattacharya,Para 33-35,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Prof. Ram Singh,Para 36-39,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Prof. Ram Singh,Para 40-41,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Shri Indranil Bhattacharyya,Para 42-44,Dovish,-1
+2026-10-07,5.5,calibrated tightening,Dr. Poonam Gupta,Para 45-49,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Dr. Poonam Gupta,Para 50,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Shri Sanjay Malhotra,Para 51-56,Hawkish,1
+2026-10-07,5.5,calibrated tightening,Shri Sanjay Malhotra,General,Hawkish,1
