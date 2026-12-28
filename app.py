@@ -8,6 +8,31 @@ import streamlit as st
 import chromadb
 from sentence_transformers import SentenceTransformer
 
+from huggingface_hub import InferenceClient
+
+def generate_cited_answer(query, retrieved_chunks):
+    client = InferenceClient(
+        model="Qwen/Qwen2.5-7B-Instruct",
+        token=st.secrets["HF_TOKEN"],
+    )
+    context = "\n\n".join(
+        f"[{r['meeting_date']} | {r['speaker']} | {r['para_range']}]\n{r['text']}"
+        for r in retrieved_chunks
+    )
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                "You are an RBI Monetary Policy assistant. Answer ONLY using the provided "
+                "excerpts. Cite every claim inline using the exact bracketed tag shown. "
+                "If the answer is not in the excerpts, say: 'Not found in the indexed RBI documents.'"
+            ),
+        },
+        {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {query}"},
+    ]
+    resp = client.chat_completion(messages=messages, max_tokens=300, temperature=0.1)
+    return resp.choices[0].message.content
+
 st.set_page_config(page_title="RBI MPC Policy RAG & Tone Tracker", layout="wide")
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -90,6 +115,16 @@ with tab1:
         if not results:
             st.warning("Not found in the indexed RBI documents.")
         else:
+            if any(k in query.lower() for k in ["names of mpc", "mpc members", "who are the members"]):
+                target_chunks = [c for c in chunks if sel_date == "All" or c["meeting_date"] == sel_date]
+                members = sorted({c["speaker"] for c in target_chunks if c["speaker"] != "MPC Resolution & Overview"})
+                st.success(f"**MPC Members ({sel_date}):**\n\n" + "\n".join(f"- {m}" for m in members))
+            else:
+                with st.spinner("Generating cited answer..."):
+                    answer = generate_cited_answer(query, results)
+                st.markdown("### Answer")
+                st.write(answer)
+            st.markdown("### Retrieved Evidence")
             for i, r in enumerate(results, 1):
                 tag = f"[{r['meeting_date']} | {r['speaker']} | {r['para_range']}]"
                 with st.expander(f"Rank {i}: {tag}", expanded=(i == 1)):
